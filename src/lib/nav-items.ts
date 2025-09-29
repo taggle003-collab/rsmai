@@ -1,6 +1,7 @@
-import { Search, MessageCircle } from "lucide-react";
+import { Telescope, MessageCircle, Bot } from "lucide-react";
 
 export const navItems = [
-    { href: "/", label: "Prospecting & Research", icon: Search },
-    { href: "/reply-crafter", label: "Reply Crafter & Follow-ups", icon: MessageCircle },
+    { href: "/", label: "Scraping", icon: Telescope },
+    { href: "/reply-crafter", label: "Craft Messages", icon: MessageCircle },
+    { href: "#", label: "Automation", icon: Bot },
 ];
